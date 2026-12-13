@@ -2,7 +2,7 @@
 
 > `navi:dev` is Navi's own local development image, built from `dockerfiles/dev_navi_hey/Dockerfile` via `make build-dev`. Unlike the production `darthjee/navi-hey` image, it bundles **no application code** — the Dockerfile only installs dependencies. Running it always requires a local checkout of this repo: `docker-compose.yml`'s `base` service mounts `./source`, `./deku-swarm`, and `./docker_volumes/config` into it at runtime.
 
-Use this option when you want to try Navi out or develop against it locally, without going through a production build. It is not one of the CI/production integration modes (Options A–D) covered in [How to Use Navi](../how_to_use_navi.md) — it's a local trial/dev path.
+Use this option when you want to try Navi out or develop against it locally, without going through a production build. It is not one of the CI/production integration modes (Options A–D) covered in [How to Use Navi](README.md) — it's a local trial/dev path.
 
 ## Standalone run
 
@@ -44,7 +44,7 @@ cd examples/navi-orders-extension && npm ci && npm run build
 docker compose up navi_extensions_app
 ```
 
-For the extensions-authoring workflow itself — [enabling extensions](./extending-navi/enabling-extensions.md#enabling-extensions), [folder layout](./extending-navi/enabling-extensions.md#folder-layout), [backend routes](./extending-navi/backend-routes.md#a-backend-route), [frontend pages](./extending-navi/frontend-pages.md#a-frontend-page), [menu entries](./extending-navi/frontend-pages.md#a-menu-entry) — see [Extending Navi with Your Own Routes and Pages](./extending-navi.md).
+For the extensions-authoring workflow itself — [enabling extensions](./extending-navi/enabling-extensions.md#enabling-extensions), [folder layout](./extending-navi/enabling-extensions.md#folder-layout), [backend routes](./extending-navi/backend-routes.md#a-backend-route), [frontend pages](./extending-navi/frontend-pages.md#a-frontend-page), [menu entries](./extending-navi/frontend-pages.md#a-menu-entry) — see [Extending Navi with Your Own Routes and Pages](./extending-navi/README.md).
 
 ## `navi_app` / `make dev` (not a way to run Navi)
 
@@ -62,4 +62,4 @@ The same `navi:dev` image also backs the unrelated `navi_app` Compose service, u
 
 This guide is about running Navi's own `navi:dev` image. The separate `dev/` folder (`navi_dev_app`, `navi_dev_frontend`, `navi_proxy`, `navi_web_proxy`) is a sample target backend plus Tent reverse proxies used to exercise Navi's cache-warming behavior against a controlled dataset — it is not what this guide covers. See `docs/agents/dev-app.md` and `docs/agents/dev-proxy.md` for that.
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

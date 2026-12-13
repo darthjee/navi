@@ -96,4 +96,4 @@ once the `listing` job, all three page jobs, and every emit have settled.
   `POST /collector/oak-category-items/{category_slug}?page={page}`.
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

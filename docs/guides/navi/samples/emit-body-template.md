@@ -97,4 +97,4 @@ as without a template.
   [Extraction Configuration](../extraction-configuration.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

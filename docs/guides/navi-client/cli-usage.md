@@ -39,4 +39,4 @@ navi-client -b http://localhost:3000 -t $NAVI_API_TOKEN -a config \
 
 The CLI prints the JSON response body to stdout on success — or, for `config` with `--file`/`--json`/`--yaml`, the array of per-namespace response bodies — or an error message to stderr and exits with status `1` on failure.
 
-[← Back to How to Use navi-hey-client](../HOW_TO_USE_NAVI-CLIENT.md)
+[← Back to How to Use navi-hey-client](README.md)

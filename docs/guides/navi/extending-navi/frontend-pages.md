@@ -112,4 +112,4 @@ entries:
 - **Hide** — `{ route: /ext/orders, hidden: true }` drops the auto-appended entry; the route stays reachable by URL.
 - The menu file and the extensions volume are **separate schemas** — neither validates the other. A menu entry pointing at a route no extension registers renders as an ordinary link that 404s when clicked.
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)

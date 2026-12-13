@@ -46,4 +46,4 @@ The mounted folder has exactly two reserved subtrees, both **flat and non-recurs
 - Either subtree may be **absent** — that is an info-level log line, not an error. A backend-only or frontend-only extension is fine.
 - Only files **directly under** `backend/` and `frontend/` are considered; nested directories are ignored.
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)

@@ -89,4 +89,4 @@ This backs `JobRegistry`'s `failed` collection, sorted by each job's `readyBy` c
 
 `deku-swarm/lib/generators/` isn't re-exported from `deku-swarm`'s public API, but it's worth understanding since factories (`JobFactory`/`WorkerFactory`, see [Setup](./setup.md)) use it by default: `IdGenerator` fills a build's `attributes.id` with a unique value if one isn't already given, delegating the actual uniqueness guarantee to `UUidGenerator` (backed by `crypto.randomUUID()` and a set of previously-seen ids, retrying on collision). Every job and worker `deku-swarm` builds for you gets a unique id this way by default — you only need to think about ids yourself if you're passing your own (e.g. a deterministic id for a job you want to look up later via `JobRegistry.jobById(id)`), in which case simply pass `{ id: 'your-value', ...otherParams }` when enqueuing and it's respected instead of generated.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

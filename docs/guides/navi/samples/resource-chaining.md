@@ -78,4 +78,4 @@ exits once the index job and all three detail jobs have settled.
   `paginated_actions` — see [Warm a paginated API](paginated-warmup.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

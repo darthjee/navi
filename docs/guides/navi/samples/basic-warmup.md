@@ -65,4 +65,4 @@ dead — the run reports the failure in its output but never fails the build.
   [Reference](../reference.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

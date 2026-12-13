@@ -47,7 +47,7 @@ Use `bump_version.sh client [version]` / `bump_version.sh deku-swarm [version]` 
 - [Running Tests](#running-tests)
 - [Roadmap](#roadmap)
 - [Installation](#installation)
-- [How to Use Navi in Your Project](https://github.com/darthjee/navi/blob/main/docs/guides/how_to_use_navi.md)
+- [How to Use Navi in Your Project](https://github.com/darthjee/navi/blob/main/docs/guides/navi/README.md)
 
 ---
 
@@ -103,7 +103,7 @@ A few loader/CLI controls (not packed-config fields) round out the surface:
 
 ### Extending Navi
 
-Add your own backend routes and dashboard pages on top of the stock image without forking it — build a small project, mount its `dist/` folder, and set `NAVI_EXTENSIONS_ENABLED=true`. See [Extending Navi with Your Own Routes and Pages](docs/guides/navi/extending-navi.md), and [Configuring the Internal Navigation Menu](docs/guides/navi/configuring-the-menu.md) to customise the nav menu.
+Add your own backend routes and dashboard pages on top of the stock image without forking it — build a small project, mount its `dist/` folder, and set `NAVI_EXTENSIONS_ENABLED=true`. See [Extending Navi with Your Own Routes and Pages](docs/guides/navi/extending-navi/README.md), and [Configuring the Internal Navigation Menu](docs/guides/navi/configuring-the-menu.md) to customise the nav menu.
 
 For example, to change the exposed port:
 

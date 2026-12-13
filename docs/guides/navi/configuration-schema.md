@@ -221,4 +221,4 @@ resolved against the response wrapper. This is a separate mechanism from `parser
 
 `current`/`maximum` are byte counts (`current` is the process RSS); `percentage` is `current / maximum * 100`; `status` is one of `low`/`medium`/`high`/`over`, derived from `percentage` against `web.memory.thresholds`.
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

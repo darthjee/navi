@@ -73,4 +73,4 @@ Every method returns a `Promise` resolving to the parsed JSON response body — 
 
 See [Reference](./reference.md) for the full request/response shape of each `/api/*` route.
 
-[← Back to How to Use navi-hey-client](../HOW_TO_USE_NAVI-CLIENT.md)
+[← Back to How to Use navi-hey-client](README.md)

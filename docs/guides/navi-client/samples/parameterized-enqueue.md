@@ -69,4 +69,4 @@ required value.
   aggregation and parameter value-type rules: [Reference](../reference.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

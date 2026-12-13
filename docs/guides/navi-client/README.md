@@ -20,8 +20,8 @@ This guide is intended for developers and AI agents who want to control a runnin
 
 ## Table of Contents
 
-- [Installation](./navi-client/installation.md) — installing `navi-hey-client` from npm.
-- [Library Usage](./navi-client/library-usage.md) — using the `NaviClient` class in your own code.
-- [CLI Usage](./navi-client/cli-usage.md) — using the `navi-client` command line tool.
-- [Samples](./navi-client/samples.md) — end-to-end recipes for driving a running Navi instance.
-- [Reference](./navi-client/reference.md) — the underlying `/api/*` HTTP namespace and error handling.
+- [Installation](./installation.md) — installing `navi-hey-client` from npm.
+- [Library Usage](./library-usage.md) — using the `NaviClient` class in your own code.
+- [CLI Usage](./cli-usage.md) — using the `navi-client` command line tool.
+- [Samples](./samples/README.md) — end-to-end recipes for driving a running Navi instance.
+- [Reference](./reference.md) — the underlying `/api/*` HTTP namespace and error handling.

@@ -106,4 +106,4 @@ setInterval(() => {
 - `stats().pruned` (`{ finished, dead }`) counts evictions cumulatively, from both `retention` and `prune()`; `clearQueues()` resets it.
 - A pruned job is gone: `jobById(id)` and `retryJob(id)` return `null` for it.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)
