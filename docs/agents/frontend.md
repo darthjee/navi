@@ -184,8 +184,8 @@ Extension bundles are built separately and must reuse the host's React instance.
 `importmap` pointing those four bare specifiers at that file so a bundle's
 runtime `import 'react'` resolves to the same module instance.
 
-See [`docs/agents/web-server.md`](web-server.md) for the `/extensions/frontend*`
-routes and the `/menu.json` `hidden` array.
+See [Route Extensions](web-server/extensions.md) for the `/extensions/frontend*`
+routes and [Routes](web-server/routes.md#get-menujson) for the `/menu.json` `hidden` array.
 
 ## Job status → colour mapping
 
