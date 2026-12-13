@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # darthjee/navi-hey-test entrypoint — dispatches the downstream extension test
-# harness. See docs/guides/navi/extending-navi.md.
+# harness. See docs/guides/navi/extending-navi/README.md.
 #
 #   all       (default)  backend suite then frontend suite, as two separate
 #                        node processes; non-zero exit if either fails
