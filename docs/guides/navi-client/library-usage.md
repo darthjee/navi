@@ -37,7 +37,7 @@ await client.engineStart({
 await client.engineStop();
 ```
 
-A `resources[]` entry may still be a bare string (unchanged) or a `{ name, parameters }` object to run that resource with per-request parameter values instead of pushing a one-off definition via `POST /api/config`. A target-level `parameters` default is shallow-merged under any per-resource `parameters`, with per-resource values winning on key collisions — no client-side code changes are needed, the payload is forwarded to the engine as-is. See [the `/api` namespace documentation](../../agents/web-server.md#api-namespace) for the full merge/validation rules.
+A `resources[]` entry may still be a bare string (unchanged) or a `{ name, parameters }` object to run that resource with per-request parameter values instead of pushing a one-off definition via `POST /api/config`. A target-level `parameters` default is shallow-merged under any per-resource `parameters`, with per-resource values winning on key collisions — no client-side code changes are needed, the payload is forwarded to the engine as-is. See [the `/api` namespace documentation](../../agents/web-server/api-namespace.md) for the full merge/validation rules.
 
 You can also point the client directly at the same YAML/JSON config files a self-hosted Navi engine reads, instead of building the payload by hand:
 

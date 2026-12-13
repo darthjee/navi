@@ -4,7 +4,7 @@ Extensions let you add your own **backend routes** and **frontend pages** on top
 
 > **Security warning.** Loading an extension runs **arbitrary JavaScript, mounted into the container, in the same process as Navi with no isolation** — full Node privileges, no sandbox, no permission model. The opt-in flag and the operator-controlled volume are the entire trust model. Only mount code you wrote or audited, from a volume you control.
 
-This page is the operator-facing walkthrough. For the container-side loader mechanics (what Navi scans, how descriptors are validated, collision handling), see [`docs/agents/web-server.md`'s Route extensions section](../../agents/web-server.md#route-extensions) (backend) and [`docs/agents/frontend.md`'s Extensions section](../../agents/frontend.md#extensions) (frontend). To run your extension's own test suite, see [Testing your extension](#testing-your-extension).
+This page is the operator-facing walkthrough. For the container-side loader mechanics (what Navi scans, how descriptors are validated, collision handling), see [`docs/agents/web-server.md`'s Route extensions section](../../agents/web-server/extensions.md) (backend) and [`docs/agents/frontend.md`'s Extensions section](../../agents/frontend.md#extensions) (frontend). To run your extension's own test suite, see [Testing your extension](#testing-your-extension).
 
 ## When to use extensions
 
