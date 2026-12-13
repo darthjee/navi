@@ -44,7 +44,7 @@ cd examples/navi-orders-extension && npm ci && npm run build
 docker compose up navi_extensions_app
 ```
 
-For the extensions-authoring workflow itself — enabling extensions, folder layout, backend routes, frontend pages, menu entries — see [Extending Navi with Your Own Routes and Pages](./extending-navi.md).
+For the extensions-authoring workflow itself — [enabling extensions](./extending-navi/enabling-extensions.md#enabling-extensions), [folder layout](./extending-navi/enabling-extensions.md#folder-layout), [backend routes](./extending-navi/backend-routes.md#a-backend-route), [frontend pages](./extending-navi/frontend-pages.md#a-frontend-page), [menu entries](./extending-navi/frontend-pages.md#a-menu-entry) — see [Extending Navi with Your Own Routes and Pages](./extending-navi.md).
 
 ## `navi_app` / `make dev` (not a way to run Navi)
 
