@@ -71,4 +71,4 @@ async perform(logContext) {
 
 See [Job Lifecycle](./job-lifecycle.md) for the full detail on `JobRegistry.enqueue()` and everything else that moves a job through its lifecycle.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

@@ -59,4 +59,4 @@ Any request that fails or returns `>= 400` rejects the whole call with an
   rules: [Reference](../reference.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

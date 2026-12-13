@@ -179,4 +179,4 @@ A listener that throws never replaces the rejection reason of `start()`.
 
 Calling `start()` again moves the engine back to `'running'`, refreshes `startedAt` and clears `stoppedAt`. `lastError` is kept across the restart until a new crash overwrites it.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

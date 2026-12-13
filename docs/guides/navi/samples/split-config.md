@@ -96,4 +96,4 @@ job has settled.
   [Splitting Configuration Across Files](../splitting-configuration.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

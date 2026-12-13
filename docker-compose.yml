@@ -23,7 +23,7 @@ services:
     depends_on: [base_build, navi_proxy]
     command: tail -f /dev/null
     # For the mounted route-handler / frontend extension workflow see
-    # docs/guides/navi/extending-navi.md (exercised by navi_extensions_app below).
+    # docs/guides/navi/extending-navi/README.md (exercised by navi_extensions_app below).
     ports:
       - 0.0.0.0:3000:3000
     links:

@@ -73,4 +73,4 @@ jobs — see [Basic headless cache warm-up](basic-warmup.md).
   [Reference](../reference.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

@@ -36,4 +36,4 @@ Run this checklist when bumping `FROM darthjee/navi-hey:<tag>` or the pulled `im
 4. **Re-run your extension's own tests** through [`darthjee/navi-hey-test`](testing.md#testing-your-extension) retagged to the new Navi version — `docker compose run --rm extension_tests`, ideally as the one CI job described in [Testing your extension](testing.md#testing-your-extension).
 5. **Restart, don't reload.** Deploying new extension code — or a new base image — means a container restart, not `PATCH /engine/reload`.
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)

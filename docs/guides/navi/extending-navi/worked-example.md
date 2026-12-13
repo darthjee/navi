@@ -88,4 +88,4 @@ To run the *built* extension against a live Navi, use the bind-mount shape from 
 
 For testing your extension in isolation — one backend spec exercising the handler, one frontend spec rendering the page — see [Testing your extension](testing.md#testing-your-extension).
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)

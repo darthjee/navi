@@ -92,4 +92,4 @@ web:
 
 For CI pipelines, omit the `web:` key so that Navi exits automatically once all jobs are processed.
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

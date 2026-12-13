@@ -75,4 +75,4 @@ every asset job have settled.
   [Warming HTML pages and their assets](../warming-html-assets.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

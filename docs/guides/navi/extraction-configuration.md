@@ -137,4 +137,4 @@ Here the regex `postid-(\d+)` captures `880433` out of the response body's `post
 
 **Related:** [Emit Configuration](emit-configuration.md) — sending each extracted item onward to an external endpoint.
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

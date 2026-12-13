@@ -135,4 +135,4 @@ JobRegistry.enqueue('greet', { name: 'World' });
 
 At this point the pool is idle and one job is waiting — nothing runs until you start the engine. Continue to [Running the Engine](./running-the-engine.md) for `Engine`, the loop that actually drives jobs to completion.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

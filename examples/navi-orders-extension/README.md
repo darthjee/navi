@@ -7,7 +7,7 @@ The SPEC-5 worked example: a self-contained **Orders** extension for the stock
 - a frontend page — `OrdersPage`, reachable at `#/ext/orders`;
 - a menu entry — **Orders**, via `config/menu.yml`.
 
-See [`docs/guides/navi/extending-navi.md`](../../docs/guides/navi/extending-navi.md)
+See [`docs/guides/navi/extending-navi/README.md`](../../docs/guides/navi/extending-navi/README.md)
 for the full narrative. This project is kept byte-aligned with that guide's
 "Worked example" section.
 

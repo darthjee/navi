@@ -81,4 +81,4 @@ namespace, and the array of per-namespace response bodies is printed to stdout.
   alternative: [Installation](../installation.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

@@ -45,4 +45,4 @@ import {
 
 If that import succeeds with no error, you're ready to move on to [Defining Jobs](./defining-jobs.md).
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

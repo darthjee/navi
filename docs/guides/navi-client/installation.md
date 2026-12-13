@@ -56,4 +56,4 @@ jobs:
           command: navi-client --base-url https://your-app.example.com --token $NAVI_API_TOKEN --action engine-start
 ```
 
-[← Back to How to Use navi-hey-client](../HOW_TO_USE_NAVI-CLIENT.md)
+[← Back to How to Use navi-hey-client](README.md)

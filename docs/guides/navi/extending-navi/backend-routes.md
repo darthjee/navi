@@ -42,4 +42,4 @@ What the handler inherits, identical to every stock handler:
 
 **No build step for the backend.** `backend/*.js` runs as-is in Navi's Node process: plain ESM, `.js` extension, `import` only. It may import anything the Navi image ships plus its own bundled `.js` siblings — it may **not** pull in npm packages the image does not already carry. The "build" for `backend/` is a straight copy of your source files into `dist/backend/`.
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)

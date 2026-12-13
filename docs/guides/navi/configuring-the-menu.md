@@ -184,7 +184,7 @@ entries:
 ## Pointing at an extension route
 
 A menu entry can target a backend route or frontend page you added through the
-[extensions mechanism](extending-navi.md). Register the route there first, then
+[extensions mechanism](extending-navi/README.md). Register the route there first, then
 add a `menu.yml` entry for it — the two files are independent schemas, so a menu
 entry pointing at a route no extension registers just renders as a link that
 404s when clicked.
@@ -193,4 +193,4 @@ An extension frontend page also gets a menu entry automatically; see
 [A menu entry](extending-navi/frontend-pages.md#a-menu-entry) for how to
 reposition or hide it.
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

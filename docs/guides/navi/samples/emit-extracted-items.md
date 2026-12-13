@@ -77,4 +77,4 @@ and both emits have settled.
   [Extraction Configuration](../extraction-configuration.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

@@ -54,4 +54,4 @@ jobs:
 
 GitHub repository: [darthjee/navi](https://github.com/darthjee/navi)
 
-Integration guide for developers and AI agents: [How to Use navi-hey-client](https://github.com/darthjee/navi/blob/main/docs/guides/HOW_TO_USE_NAVI-CLIENT.md)
+Integration guide for developers and AI agents: [How to Use navi-hey-client](https://github.com/darthjee/navi/blob/main/docs/guides/navi-client/README.md)

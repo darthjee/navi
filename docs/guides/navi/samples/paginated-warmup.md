@@ -81,4 +81,4 @@ The process exits once the `categories` job and both page jobs have settled.
   [Paginated Actions](../paginated-actions.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

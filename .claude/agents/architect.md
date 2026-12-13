@@ -28,7 +28,7 @@ Delegate implementation, exploration, and planning work to the right agent. Neve
 | `deku-sprout` | `deku-sprout/` — the `deku-sprout` npm package: the shared logging classes (`BaseLogger`, `ConsoleLogger`, `LoggerGroup`, `Logger`) |
 | `spec-support` | `spec-support/` — the private `navi-spec-support` package: the jsdom/React spec bootstrap shared by `frontend/` and `dev/frontend/` |
 | `docker` | `dockerfiles/` and root `docker-compose.yml` — Dockerfiles for every service image (dev app, dev frontend, dev proxies, production build) |
-| `docs` | User-facing docs: `README.md`, `docs/guides/how_to_use_navi.md`, `docs/guides/navi/*`, `docs/guides/HOW_TO_USE_NAVI-CLIENT.md`, `docs/guides/navi-client/*`, `docs/guides/HOW_TO_USE_DEKU_SWARM.md`, `docs/guides/deku-swarm/*`, `DOCKERHUB_DESCRIPTION.md`, `clients/node/README.md` |
+| `docs` | User-facing docs: `README.md`, `docs/guides/navi/**` (hub: `README.md`), `docs/guides/navi-client/**` (hub: `README.md`), `docs/guides/deku-swarm/**` (hub: `README.md`), the redirect stubs at `docs/guides/*.md`, `DOCKERHUB_DESCRIPTION.md`, `DOCKERHUB_DESCRIPTION_CLIENT.md`, `clients/node/README.md` |
 | `guide` | `examples/` — runnable worked-example projects that demonstrate building on top of Navi (extensions, derived images) |
 
 ## How to coordinate

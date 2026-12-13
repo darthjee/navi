@@ -69,4 +69,4 @@ rejects the same way, so one handler shape covers all of them.
   [Reference](../reference.md).
 
 ---
-[← Back to Samples](../samples.md)
+[← Back to Samples](README.md)

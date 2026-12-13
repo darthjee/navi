@@ -133,4 +133,4 @@ Matches ready jobs to idle workers. Built automatically by `Engine` unless you i
 
 `IdentifyableCollection`, `Queue`, and `SortedCollection` are the small building blocks used internally by the registries. See [Collections](./collections.md) for the full method tables and standalone usage examples — most consumers only need `Job`, `JobFactory`, `JobRegistry`, `Worker`, `WorkerFactory`, `WorkersRegistry`, and `Engine`.
 
-[← Back to How to Use deku-swarm](../HOW_TO_USE_DEKU_SWARM.md)
+[← Back to How to Use deku-swarm](README.md)

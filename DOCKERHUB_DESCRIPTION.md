@@ -62,7 +62,7 @@ A few loader/CLI controls (not packed-config fields) round out the surface:
 
 ### Extending Navi
 
-Add your own backend routes and dashboard pages on top of the stock image without forking it — build a small project, mount its `dist/` folder, and set `NAVI_EXTENSIONS_ENABLED=true`. See [Extending Navi with Your Own Routes and Pages](https://github.com/darthjee/navi/blob/main/docs/guides/navi/extending-navi.md), and [Configuring the Internal Navigation Menu](https://github.com/darthjee/navi/blob/main/docs/guides/navi/configuring-the-menu.md) to customise the nav menu.
+Add your own backend routes and dashboard pages on top of the stock image without forking it — build a small project, mount its `dist/` folder, and set `NAVI_EXTENSIONS_ENABLED=true`. See [Extending Navi with Your Own Routes and Pages](https://github.com/darthjee/navi/blob/main/docs/guides/navi/extending-navi/README.md), and [Configuring the Internal Navigation Menu](https://github.com/darthjee/navi/blob/main/docs/guides/navi/configuring-the-menu.md) to customise the nav menu.
 
 ### Custom Configuration
 
@@ -101,4 +101,4 @@ For example, requesting `/categories.json` might return `[{ "id": 1 }, { "id": 2
 
 GitHub repository: [darthjee/navi](https://github.com/darthjee/navi)
 
-Integration guide for developers and AI agents: [How to Use Navi in Your Project](https://github.com/darthjee/navi/blob/main/docs/guides/how_to_use_navi.md)
+Integration guide for developers and AI agents: [How to Use Navi in Your Project](https://github.com/darthjee/navi/blob/main/docs/guides/navi/README.md)

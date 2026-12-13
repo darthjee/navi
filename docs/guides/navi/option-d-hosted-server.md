@@ -58,6 +58,6 @@ navi-client -b http://localhost:3000 -t $NAVI_API_TOKEN -a engine-start \
 
 Starting the engine this way returns immediately — the CI step that triggers it does not wait for the warm-up run itself to finish, unlike Options A/B/C.
 
-For anything beyond this quick example — installation, library usage, full CLI/action reference — see [How to Use navi-hey-client](../HOW_TO_USE_NAVI-CLIENT.md).
+For anything beyond this quick example — installation, library usage, full CLI/action reference — see [How to Use navi-hey-client](../navi-client/README.md).
 
-[← Back to How to Use Navi](../how_to_use_navi.md)
+[← Back to How to Use Navi](README.md)

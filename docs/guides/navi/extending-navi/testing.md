@@ -129,4 +129,4 @@ Without compose: `docker run --rm -v "$PWD/src:/work/src:ro" -v "$PWD/tests:/wor
 
 **CI hook.** A downstream project wires this as **one job**: build or pull `darthjee/navi-hey-test:<navi-tag>` pinned to the Navi tag its deployment image runs `FROM`, then `docker compose run --rm extension_tests`, on every PR. That job is also where [Upgrading the base image](deploying.md#upgrading-the-base-image) item 4 is exercised on a Navi bump.
 
-[← Back to Extending Navi](../extending-navi.md)
+[← Back to Extending Navi](README.md)
