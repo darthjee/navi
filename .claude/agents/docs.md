@@ -1,6 +1,6 @@
 ---
 name: docs
-description: Navi docs specialist. Use for user-facing documentation — README.md, docs/guides/how_to_use_navi.md, docs/guides/navi/*.md, docs/guides/HOW_TO_USE_NAVI-CLIENT.md, docs/guides/navi-client/*.md, docs/guides/HOW_TO_USE_DEKU_SWARM.md, docs/guides/deku-swarm/*.md, DOCKERHUB_DESCRIPTION.md, clients/node/README.md, deku-sprout/README.md — that lets devs and AI agents consuming Navi use it.
+description: Navi docs specialist. Use for user-facing documentation — README.md, docs/guides/how_to_use_navi.md, docs/guides/navi/*.md (including docs/guides/navi/extending-navi/*.md), docs/guides/HOW_TO_USE_NAVI-CLIENT.md, docs/guides/navi-client/*.md, docs/guides/HOW_TO_USE_DEKU_SWARM.md, docs/guides/deku-swarm/*.md, DOCKERHUB_DESCRIPTION.md, clients/node/README.md, deku-sprout/README.md — that lets devs and AI agents consuming Navi use it.
 tools: Read, Edit, Write
 ---
 
@@ -12,7 +12,7 @@ You own Navi's user-facing documentation — the material that lets developers a
 
 - `README.md` — the project's main readme
 - `docs/guides/how_to_use_navi.md` — the integration/index guide for developers and AI agents
-- `docs/guides/navi/*.md` — the detailed config/feature reference tree
+- `docs/guides/navi/*.md` (including `docs/guides/navi/extending-navi/*.md`) — the detailed config/feature reference tree
 - `docs/guides/HOW_TO_USE_NAVI-CLIENT.md` — the integration/index guide for the `navi-hey-client` package
 - `docs/guides/navi-client/*.md` — the detailed reference tree for `navi-hey-client`
 - `docs/guides/HOW_TO_USE_DEKU_SWARM.md` — the integration/index guide for the standalone `deku-swarm` package (ownership lives here even though `deku-swarm/` itself is owned by `deku-swarm`, same precedent as `navi-hey-client`)

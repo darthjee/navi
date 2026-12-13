@@ -58,7 +58,7 @@ No dedicated job. `jasmine-frontend` and `jasmine-dev-frontend` check out the re
 
 ## `navi-hey-test` image
 
-`dockerfiles/navi-hey-test/` reuses `dom.js`, `loader.js` and `transform_hooks.js` from `spec-support/` (and `fetch.js` from `frontend/spec/support/`), baking them into the image so extension authors can `import { useContainer } from 'navi-hey/testing/dom.js'`. That downstream contract (`navi-hey/testing/dom.js` and `navi-hey/testing/fetch.js`) does not change; see [extending Navi](../guides/navi/extending-navi.md).
+`dockerfiles/navi-hey-test/` reuses `dom.js`, `loader.js` and `transform_hooks.js` from `spec-support/` (and `fetch.js` from `frontend/spec/support/`), baking them into the image so extension authors can `import { useContainer } from 'navi-hey/testing/dom.js'`. That downstream contract (`navi-hey/testing/dom.js` and `navi-hey/testing/fetch.js`) does not change; see [extending Navi](../guides/navi/extending-navi/testing.md).
 
 ## Related
 

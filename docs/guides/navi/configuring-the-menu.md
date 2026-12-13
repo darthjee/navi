@@ -189,4 +189,8 @@ add a `menu.yml` entry for it — the two files are independent schemas, so a me
 entry pointing at a route no extension registers just renders as a link that
 404s when clicked.
 
+An extension frontend page also gets a menu entry automatically; see
+[A menu entry](extending-navi/frontend-pages.md#a-menu-entry) for how to
+reposition or hide it.
+
 [← Back to How to Use Navi](../how_to_use_navi.md)
