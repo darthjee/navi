@@ -60,7 +60,7 @@ await client.engineStop();
 await client.configFromFiles(['./config/reports.yml', './config/billing.json']);
 ```
 
-A `resources[]` entry may still be a bare string (unchanged) or a `{ name, parameters }` object to run that resource with per-request parameter values instead of pushing a one-off definition via `POST /api/config`. A target-level `parameters` default is shallow-merged under any per-resource `parameters`, with per-resource values winning on key collisions — no client-side code changes are needed, the payload is forwarded to the engine as-is. See [the `/api` namespace documentation](https://github.com/darthjee/navi/blob/main/docs/agents/web-server.md#api-namespace) for the full merge/validation rules.
+A `resources[]` entry may still be a bare string (unchanged) or a `{ name, parameters }` object to run that resource with per-request parameter values instead of pushing a one-off definition via `POST /api/config`. A target-level `parameters` default is shallow-merged under any per-resource `parameters`, with per-resource values winning on key collisions — no client-side code changes are needed, the payload is forwarded to the engine as-is. See [the `/api` namespace documentation](https://github.com/darthjee/navi/blob/main/docs/agents/web-server/api-namespace.md) for the full merge/validation rules.
 
 ### `NaviClient`
 
@@ -83,7 +83,7 @@ A `resources[]` entry may still be a bare string (unchanged) or a `{ name, param
 
 Every method returns a `Promise` resolving to the parsed JSON response body (or, for the `configFrom*` methods, an array of them), and rejects with an `ApiRequestFailed` error (`statusCode`, `url`, `body`) when a request fails or the response status is `>= 400`. For `>= 400` responses the error message also includes the server's reason — the body's `error` field when present, otherwise the raw body cut to 200 characters (nothing when the body is empty) — e.g. `Request to http://localhost:3000/api/config failed with status 400: Resource "game_common_items" not found.`. The CLI prints this same message to stderr.
 
-See the main [Navi `/api` namespace documentation](https://github.com/darthjee/navi/blob/main/docs/agents/web-server.md#api-namespace) for the full request/response shape of each route.
+See the main [Navi `/api` namespace documentation](https://github.com/darthjee/navi/blob/main/docs/agents/web-server/api-namespace.md) for the full request/response shape of each route.
 
 ## CLI usage
 

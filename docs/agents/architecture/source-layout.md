@@ -145,7 +145,7 @@ Plain-object views of domain models, used by the web server's JSON responses:
 
 ### `server/`
 
-Express-based web server. `Router` wires all request handler executors and serves the React SPA from `source/static/`. Routes are declared as a config map of path → `HandlerConfig` instance; `HandlerConfig` holds the executor class and any extra constructor parameters, then lazily constructs the executor with `(req, res, ...parameters)` on each request. The shared `RequestHandler` base remains under `common/server/` for `dev/app`, while `source/` routes register executors directly via `RouteRegister`, which maps domain errors to HTTP status codes (403/404/500). See [Web Server](../web-server.md) for the full route reference.
+Express-based web server. `Router` wires all request handler executors and serves the React SPA from `source/static/`. Routes are declared as a config map of path → `HandlerConfig` instance; `HandlerConfig` holds the executor class and any extra constructor parameters, then lazily constructs the executor with `(req, res, ...parameters)` on each request. The shared `RequestHandler` base remains under `common/server/` for `dev/app`, while `source/` routes register executors directly via `RouteRegister`, which maps domain errors to HTTP status codes (403/404/500). See [Web Server routes](../web-server/routes.md) for the full route reference.
 
 Subfolders:
 

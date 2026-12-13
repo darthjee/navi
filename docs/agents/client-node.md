@@ -1,6 +1,6 @@
 # Client (Node)
 
-`clients/node/` publishes `navi-hey-client`, a thin Node.js wrapper (library + CLI) over a running Navi instance's token-secured `/api/*` HTTP namespace: `POST /api/config`, `POST /api/engine/start`, `POST /api/engine/stop`. See [Web Server](web-server.md#api-namespace) for the full request/response shape of each route — this package performs no client-side config/resource logic, it only forwards calls with the `Authorization: Bearer <token>` header handled internally.
+`clients/node/` publishes `navi-hey-client`, a thin Node.js wrapper (library + CLI) over a running Navi instance's token-secured `/api/*` HTTP namespace: `POST /api/config`, `POST /api/engine/start`, `POST /api/engine/stop`. See [Web Server](web-server/api-namespace.md) for the full request/response shape of each route — this package performs no client-side config/resource logic, it only forwards calls with the `Authorization: Bearer <token>` header handled internally.
 
 ## Package layout
 
